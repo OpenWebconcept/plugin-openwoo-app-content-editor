@@ -13,7 +13,7 @@
  * Plugin Name:       OpenWoo.App Content Editor
  * Plugin URI:        https://www.openwebconcept.nl
  * Description:       A content editor in WordPress for the OpenWoo.App.
- * Version:           0.0.4
+ * Version:           0.0.5
  * Author:            Acato
  * Author URI:        https://www.acato.nl
  * License:           EUPL-1.2
